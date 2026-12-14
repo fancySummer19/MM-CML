@@ -4,9 +4,9 @@
 
 Jing Yu, Zhipeng Ru, Xuan Zhou, Heye Wu, and Minggang Gan
 
-This repository accompanies the MM-CML paper and provides evaluation code, sample data, and the supplementary appendix.
+This repository accompanies the MM-CML paper and provides evaluation code and sample data.
 
-[Supplementary appendix (PDF)](MM-CML_AAAI2027_appendix.pdf) · [Evaluation code](code/) · [Sample data](data/) · [Data card](DATA_CARD.md)
+[Evaluation code](code/) · [Sample data](data/) · [Data card](DATA_CARD.md)
 
 ![MM-CML benchmark overview with the General and Culture categories and example questions in four languages](assets/mm-cml-overview.png)
 
@@ -24,18 +24,16 @@ In our evaluation of 11 models, the average General score dropped from **69.45**
 | Component | Status |
 | --- | --- |
 | Paper | Accepted to AAAI 2027 |
-| Supplementary appendix | Included as a PDF |
 | Evaluation code | Initial release with four language adapters and shared scoring code |
 | Sample data | 24 items across four languages and six categories |
 | Full dataset | 7,200 items, currently withheld |
 
-The sample includes one item per language and category for inspecting the data format and trying the adapters. The appendix provides dataset distributions, adaptation settings, inference and scoring prompts, and additional examples.
+The sample includes one item per language and category for inspecting the data format and trying the adapters.
 
 ## 📂 Repository structure
 
 ```text
 MM-CML/
-├── MM-CML_AAAI2027_appendix.pdf
 ├── assets/
 │   └── mm-cml-overview.png
 ├── code/        # Language adapters and shared scoring code
